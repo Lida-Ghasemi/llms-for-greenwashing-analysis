@@ -21,7 +21,7 @@ ENVIRONMENTAL_TERMS = [
     "ccus",
     "unfccc",
     "ipcc",
-    "eficiency",
+    "efficiency",
 ]
 
 ## get api key from https://console.groq.com/keys
